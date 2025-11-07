@@ -12,8 +12,7 @@ Prophet Model Forecasting
 Forecast cryptocurrency prices up to 6 months ahead
 Interactive forecast visualization
 trend and seasonality component plots
-| Category                                  | Tools Used                     |
-| ----------------------------------------- | ------------------------------ |
+| Category                                  | Tools Used                     
 | **Frontend/UI**                           | Streamlit                      |
 | **Data Source**                           | Yahoo Finance (via `yfinance`) |
 | **Visualization**                         | Plotly Express, Matplotlib     |
